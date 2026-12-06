@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Navya!
 
-<!--
-**bvnavya383-hub/bvnavya383-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+🎓 Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Passionate about learning new technologies and building projects.
+
+### 🛠️ Technical Skills
+- Java
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+
+### 🚀 My Projects
+
+**1. VoiceGuard**
+
+AI Voice Agent Safety & Invariant Verification
+
+[View VoiceGuard](https://github.com/bvnavya383-hub/VoiceGuard)
+
+**2. FutureMind**
+
+[View FutureMind](https://github.com/bvnavya383-hub/futuremind)
+
+### 🎯 My Goals
+- Improve my programming skills.
+- Build real-world applications.
+- Explore Artificial Intelligence.
+- Become a successful Software Developer.
+
+### 📫 Connect with Me
+
+[GitHub Profile](https://github.com/bvnavya383-hub)
